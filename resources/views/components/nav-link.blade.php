@@ -1,0 +1,1 @@
+<a {{$attributes}} class="transition-colors duration-300 hover:text-yellow-300">{{$slot}}</a>
