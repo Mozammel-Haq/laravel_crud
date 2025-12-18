@@ -5,7 +5,7 @@
         <form action="{{ URL('customers/update', $customer->id) }}" method="POST" enctype="multipart/form-data"
             class="bg-white p-6 rounded-lg shadow-md">
             @csrf
-
+            @method('PUT')
             <!-- Full Name -->
             <div class="mb-4">
                 <label for="full_name" class="block text-gray-700">Full Name</label>
@@ -53,6 +53,9 @@
                 <label for="photo" class="block text-gray-700">Profile Photo</label>
                 <input type="file" name="photo" id="photo"
                     class="mt-1 p-2 w-full border border-gray-300 rounded">
+                    <div class="m-4">
+                         <img src="{{ asset('storage/photo/customer') }}/{{ $customer->photo }}" alt="John's Photo" class="rounded-full w-12 h-12 object-cover">
+                    </div>
                 {{-- @error('photo') 
                     <div class="text-red-500 text-sm mt-1">{{ $message }}</div>
                 @enderror --}}

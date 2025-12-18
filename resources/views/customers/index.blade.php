@@ -24,7 +24,7 @@
                         <td class="py-3 px-4">#0-{{ $customer->id }}</td>
                         <td class="py-3 px-4">{{ $customer->full_name }}</td>
                         <td class="py-3 px-4">
-                            <img src="#" alt="John's Photo" class="rounded-full w-12 h-12 object-cover">
+                            <img src="{{ asset('storage/photo/customer') }}/{{ $customer->photo }}" alt="John's Photo" class="rounded-full w-12 h-12 object-cover">
                         </td>
                         <td class="py-3 px-4">{{ $customer->email }}</td>
                         <td class="py-3 px-4">{{ $customer->phone }}</td>

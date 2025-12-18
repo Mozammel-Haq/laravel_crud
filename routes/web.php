@@ -13,6 +13,6 @@ Route::prefix('customers/')->controller(CustomerController::class)->group(functi
     Route::get('create', 'create');
     Route::get('edit/{id}', 'edit');
     Route::post('save', 'save');
-    Route::post('update/{id}', 'update');
+    Route::put('update/{id}', 'update');
     Route::delete('delete/{id}', 'delete');
 });
